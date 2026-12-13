@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
-  <meta name="description" content="我是陈实（Asher Chen），做企业安全架构和 AI 安全研发。了解我的个人项目 Agent Memory Hub 和 AI 本地脱敏工具，查看使用示例、验证记录与试用方式。">
-  <meta property="og:title" content="陈实 Asher Chen | AI 安全与独立开发">
+  <meta name="description" content="Asher Chen 的两款 AI 工具。用 Agent Memory Hub 在不同助手间接续项目、核对原文，用 AI 本地脱敏工具在分享工单前隐去敏感信息。">
+  <meta property="og:title" content="Asher Chen | AI 记忆与隐私工具">
   <meta property="og:description" content="换个 AI 助手，项目经验和原文依据都能带过去。发出资料前，先在本机隐去敏感信息。">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://asherchenshi.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://asherchenshi.github.io/">
   <link rel="alternate" hreflang="en" href="https://asherchenshi.github.io/en.html">
-  <title>陈实 Asher Chen | AI 安全与独立开发</title>
+  <title>Asher Chen | AI 记忆与隐私工具</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
@@ -34,25 +34,22 @@
       <a class="brand" href="#home"><img src="assets/mark.svg" width="42" height="35" alt="">Asher Chen</a>
       <nav aria-label="主导航">
         <a href="#home" aria-current="location">首页</a>
-        <a href="#products">AI 产品</a>
-        <a href="#about">关于我</a>
-        <a href="#contact" class="outline">联系我 <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="#products">产品</a>
+        <a href="#about">初衷</a>
+        <a href="#contact" class="outline">联系 <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
       <a class="language" lang="en" hreflang="en" href="en.html" aria-label="Switch to English">EN</a>
     </div>
   </header>
 
   <main class="wrap">
-    <section id="home" class="hero" aria-labelledby="name">
+    <section id="home" class="hero" aria-labelledby="intro-title">
       <div class="intro">
-        <p class="hello">你好，我是</p>
-        <h1 id="name">陈实 <span lang="en">Asher Chen</span></h1>
-        <p class="role">AI 安全工程师<span aria-hidden="true"> / </span>独立开发者</p>
-        <p class="bio">我希望 AI 记住项目里踩过的坑，又不必看到客户的邮箱。于是，我做了这两款工具。</p>
+        <h1 id="intro-title">让 AI 记住项目，<br>把隐私留在本地<span aria-hidden="true"></span></h1>
+        <p class="bio">换个 AI 助手，带上之前的决定和原文依据。分享工单前，先在本机隐去客户的邮箱和手机号。</p>
         <div class="actions">
-          <a class="button" href="#products">探索我的产品 <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a class="social" href="https://github.com/AsherChenShi" target="_blank" rel="noopener noreferrer" aria-label="GitHub 主页" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
-          <a class="social" href="https://x.com/aisherchen" target="_blank" rel="noopener noreferrer" aria-label="X 主页" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a>
+          <a class="button launch" href="#memory" aria-haspopup="dialog" aria-label="体验 Agent Memory Hub 的记忆交接示例">Agent Memory Hub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button secondary launch" href="#privacy" aria-haspopup="dialog" aria-label="体验 AI 本地脱敏工具的工单示例">AI 本地脱敏工具 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </div>
       <img class="mountains" width="1536" height="1024" src="assets/mountains.webp" alt="" fetchpriority="high">
@@ -61,7 +58,7 @@
     <section id="products" class="section" aria-labelledby="products-title">
       <div class="heading">
         <h2 id="products-title">AI 产品</h2>
-        <span lang="en">Selected projects</span>
+        <span lang="en">AI tools</span>
       </div>
       <div class="projects">
         <article>
@@ -70,7 +67,8 @@
           <p>换个 AI 助手，也能接着上次的进度做。遇到两份文档说法不一，可以对照原文，查清哪条规则还有效。</p>
           <img src="assets/memory.webp" width="600" height="600" alt="">
           <div class="links">
-            <a class="case" href="#memory" aria-haspopup="dialog" aria-label="查看 Agent Memory Hub 案例">查看案例 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="case" href="#memory" aria-haspopup="dialog" aria-label="查看 Agent Memory Hub 案例">互动示例 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="trial" href="https://github.com/AsherChenShi/agent-memory-hub/releases/tag/v0.4.0" target="_blank" rel="noopener noreferrer">下载试用 <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
             <a href="https://github.com/AsherChenShi/agent-memory-hub" target="_blank" rel="noopener noreferrer" aria-label="Agent Memory Hub 的 GitHub 仓库">GitHub <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </article>
@@ -80,53 +78,32 @@
           <p>发工单给 AI 前，先在本机隐去邮箱、手机号等信息。复核副本后再发送。</p>
           <img src="assets/privacy.webp" width="600" height="600" alt="">
           <div class="links">
-            <a class="case" href="#privacy" aria-haspopup="dialog" aria-label="查看 AI 本地脱敏工具案例">查看案例 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="case" href="#privacy" aria-haspopup="dialog" aria-label="查看 AI 本地脱敏工具案例">互动示例 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="trial" href="https://github.com/AsherChenShi/local-privacy-sanitize/blob/main/README.md" target="_blank" rel="noopener noreferrer">试用指南 <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
             <a href="https://github.com/AsherChenShi/local-privacy-sanitize" target="_blank" rel="noopener noreferrer" aria-label="AI 本地脱敏工具的 GitHub 仓库">GitHub <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="about" class="section" aria-labelledby="about-title">
-      <div class="heading">
-        <h2 id="about-title">关于我</h2>
-        <span lang="en">About me</span>
+    <section id="about" class="section origin" aria-labelledby="about-title">
+      <div>
+        <div class="heading"><h2 id="about-title">为什么做这两款工具</h2></div>
+        <p class="byline" lang="en">Asher Chen</p>
       </div>
-      <div class="profile">
-        <div>
-          <h3>从安全评审到自己做产品</h3>
-          <p>做企业安全评审时，我常问，谁能看到这些数据？出了问题，还能找到当时的依据吗？</p>
-          <p>有一次，工具升级了，我还照着半年前的记录排查问题，结果走了弯路。那条记录只写了怎么改，没说适用哪个版本。</p>
-          <p>所以我设计 Agent Memory Hub 时，特别在意一条经验从哪来、什么时候适用，以及过期后怎么撤回。</p>
-          <p class="education">德国凯泽斯劳滕工业大学 · 计算机科学硕士</p>
-        </div>
-        <ol class="history" aria-label="工作经历">
-          <li>
-            <span>2025.07 — 至今</span>
-            <h3>沃尔玛中国 <small>高级信息安全工程师</small></h3>
-            <p>负责解决方案安全架构评审，主导或参与了 7 款以上 AI 产品的安全评估，包括企业 AI 网关和办公助手。</p>
-          </li>
-          <li>
-            <span>2023.03 — 2025.07</span>
-            <h3>博世中国 <small>信息安全经理</small></h3>
-            <p>参与电动自行车应用、云平台与 AI 助手的安全评估，协调测试、整改和复测。</p>
-          </li>
-          <li>
-            <span>2021 — 2022</span>
-            <h3>Fraunhofer IESE <small>安全研究实习生</small></h3>
-            <p>在德国研究如何通过静态代码分析发现软件安全问题，与团队共同发表 SCORED 2022 论文。</p>
-          </li>
-        </ol>
+      <div class="note">
+        <p>有一次，工具升级了，我还照着半年前的笔记排查问题，走了弯路。那条笔记写了怎么改，却没写适用哪个版本。所以我做 Agent Memory Hub 时，特别在意能不能查到原文，看清后来改了什么。</p>
+        <p>做本地脱敏工具时，我想的是哪些细节可以省去。比如排查一张工单，AI 需要知道确认邮件发了两次，客户只收到一封。至于客户的邮箱地址，换成一个代号就够了。</p>
       </div>
     </section>
 
     <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div>
         <div class="heading">
-          <h2 id="contact-title">联系我</h2>
+          <h2 id="contact-title">试用与合作</h2>
           <span lang="en">Get in touch</span>
         </div>
-        <p>想在团队里试用，欢迎在 X 上聊聊你的场景。遇到产品问题，也可以在 GitHub 反馈。</p>
+        <p>想在团队里试用，或把工具接入现有工作流？欢迎在 X 上聊聊你的场景。问题和功能建议也可以发到 GitHub。</p>
       </div>
       <div class="contact-links">
         <a href="https://x.com/aisherchen" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#x"/></svg>@aisherchen <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>

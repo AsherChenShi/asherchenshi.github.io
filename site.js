@@ -10,7 +10,10 @@ function updateNav() {
   sections.forEach((section, i) => {
     if (section.getBoundingClientRect().top <= line) current = i;
   });
-  if (atEnd) current = sections.length - 1;
+  if (atEnd) {
+    const target = navLinks.findIndex(link => link.hash === location.hash);
+    current = target > 0 && sections[target].getBoundingClientRect().top >= 0 ? target : sections.length - 1;
+  }
   languageLink.hash = current ? navLinks[current].hash : "";
   navLinks.forEach((link, i) => {
     if (i === current) link.setAttribute("aria-current", "location");
@@ -49,11 +52,13 @@ for (const dialog of dialogs) {
 
 // Keep case links shareable and let Back close the overlay without losing scroll.
 let returnLink;
+let pendingTrigger;
 function openFromHash() {
   for (const dialog of dialogs) {
     const selected = location.hash === "#" + dialog.id;
     if (selected && !dialog.open) {
-      returnLink = document.querySelector('.case[href="#' + dialog.id + '"]');
+      returnLink = pendingTrigger || document.querySelector('.case[href="#' + dialog.id + '"]');
+      pendingTrigger = undefined;
       setResult(dialog, false);
       for (const details of dialog.querySelectorAll("details")) details.open = false;
       dialog.showModal();
@@ -67,16 +72,18 @@ function openFromHash() {
     returnLink = undefined;
   }
 }
-document.querySelectorAll(".case").forEach(link => {
+document.querySelectorAll(".case, .launch").forEach(link => {
   link.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    pendingTrigger = link;
     history.pushState({ caseOpened: true }, "", link.hash);
     openFromHash();
   });
 });
 // Wait for hashchange. During popstate Chrome still resets focus to the fragment.
 window.addEventListener("hashchange", openFromHash);
+window.addEventListener("hashchange", updateNav);
 openFromHash();
 
 // Both product repositories publish a bilingual data file. Never load remote
@@ -142,6 +149,7 @@ function showProject(id, data) {
   if (id === "memory") {
     const trial = dialog.querySelector(".detail-links .button");
     trial.href = "https://github.com/AsherChenShi/agent-memory-hub/releases/tag/" + data.version;
+    card.querySelector(".trial").href = trial.href;
     trial.firstChild.textContent = (englishPage ? "Try " : "试用 ") + data.version + " ";
     if (data.version !== "v0.4.0") dialog.querySelector(".benchmarks summary").append(" · v0.4.0");
   }
