@@ -103,7 +103,7 @@ function updateStudy(dialog, data) {
   const valid = Array.isArray(study) && study.length === (hub ? 3 : 5) &&
     study[0] > 0 && study[0] <= 100000 && study.every(n => Number.isSafeInteger(n) &&
       n >= 0 && n <= study[0]) && (hub || (study[1] > study[2] && study[3] > study[4]));
-  if (hub) heading.append(" · " + (valid ? version : old));
+  if (hub && !valid && version !== old) heading.append(" · " + old);
   if (!valid) return;
   const [n, a, b, c, d] = study;
   const bold = s => {
@@ -143,12 +143,16 @@ function showProject(id, data) {
     const trial = dialog.querySelector(".detail-links .button");
     trial.href = "https://github.com/AsherChenShi/agent-memory-hub/releases/tag/" + data.version;
     trial.firstChild.textContent = (englishPage ? "Try " : "试用 ") + data.version + " ";
-    const other = dialog.querySelector(".benchmarks summary");
-    other.textContent = (englishPage ? "Five more benchmarks and setup notes" : "其他 5 组自测与使用说明") + " · v0.4.0";
+    if (data.version !== "v0.4.0") dialog.querySelector(".benchmarks summary").append(" · v0.4.0");
   }
   updateStudy(dialog, data);
   const notes = document.createElement("details");
   notes.className = "benchmarks project-guide";
+  notes.addEventListener("toggle", () => {
+    if (!notes.open || !dialog.open) return;
+    const topBar = dialog.querySelector(".dialog-top");
+    dialog.scrollTop += notes.getBoundingClientRect().top - topBar.getBoundingClientRect().bottom - 8;
+  });
   const title = document.createElement("summary");
   title.textContent = englishPage ? "From the project README" : "查看项目说明与使用目录";
   const intro = document.createElement("p");

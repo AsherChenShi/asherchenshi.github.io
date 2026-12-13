@@ -265,7 +265,7 @@ dialog::backdrop { background: rgb(23 24 20 / 47%) }
 .project-guide { margin-top: 18px; border-top: 1px solid var(--line); border-bottom: 0; overflow-wrap: anywhere }
 .project-guide a { display: block; width: fit-content; max-width: 100%; padding-block: 6px }
 .category { overflow-wrap: anywhere }
-#memory .dialog-top { position: sticky; top: 0; background: var(--paper); z-index: 1 }
+.detail .dialog-top { position: sticky; top: 0; background: var(--paper); z-index: 1 }
 #memory .demo { margin-block: 15px; padding-block: 15px }
 .demo button {
   color: var(--ink);
