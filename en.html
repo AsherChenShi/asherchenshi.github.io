@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Asher Chen, AI security engineer and independent developer. Explore Agent Memory Hub and Local Privacy Sanitize through interactive examples, benchmarks and setup guides.">
+  <meta property="og:title" content="Asher Chen | AI Security Engineer & Independent Developer">
+  <meta property="og:description" content="Carry project decisions and their sources across AI assistants. Redact sensitive details on your device before sharing.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://asherchenshi.github.io/en.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://asherchenshi.github.io/">
+  <link rel="alternate" hreflang="en" href="https://asherchenshi.github.io/en.html">
+  <title>Asher Chen | AI Security Engineer & Independent Developer</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .8C5.7.8.6 5.95.6 12.27c0 5.05 3.27 9.33 7.8 10.85.57.1.78-.24.78-.55v-2.14c-3.17.7-3.84-1.35-3.84-1.35-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.14.08 1.75 1.19 1.75 1.19 1.02 1.76 2.68 1.25 3.34.96.1-.75.4-1.25.72-1.54-2.53-.29-5.19-1.27-5.19-5.67 0-1.25.44-2.27 1.17-3.08-.12-.29-.51-1.46.1-3.04 0 0 .96-.31 3.14 1.18A10.8 10.8 0 0 1 12 6.31c.97 0 1.94.13 2.85.39 2.18-1.49 3.13-1.18 3.13-1.18.63 1.58.24 2.75.12 3.04a4.43 4.43 0 0 1 1.17 3.08c0 4.41-2.67 5.38-5.21 5.66.41.36.78 1.06.78 2.13v3.14c0 .31.2.66.79.55a11.44 11.44 0 0 0 7.77-10.85C23.4 5.95 18.3.8 12 .8Z"/>
+    </symbol>
+    <symbol id="x" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M18.9 2H22l-7.1 8.16L23.3 22h-6.56l-5.15-6.97L5.49 22H2.36l7.75-8.89L2.02 2h6.74l4.65 6.33L18.9 2Zm-1.1 17.91h1.76L7.78 3.98H5.9Z"/>
+    </symbol>
+  </svg>
+  <a href="#products" class="skip">Skip to projects</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="assets/mark.svg" width="42" height="35" alt="">Asher Chen</a>
+      <nav aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#products">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="outline">Contact <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+      <a class="language" lang="zh-CN" hreflang="zh-CN" href="index.html" aria-label="切换到中文">中文</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="hello">Hi, I’m</p>
+        <h1 id="name"><span>Asher Chen</span></h1>
+        <p class="role">AI security engineer<span aria-hidden="true"> / </span>Independent developer</p>
+        <p class="bio">I want my AI assistant to remember how we fixed a bug without ever seeing a customer’s email address. That’s why I built these two tools.</p>
+        <div class="actions">
+          <a class="button" href="#products">Explore my work <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="social" href="https://github.com/AsherChenShi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+          <a class="social" href="https://x.com/aisherchen" target="_blank" rel="noopener noreferrer" aria-label="X profile" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a>
+        </div>
+      </div>
+      <img class="mountains" width="1536" height="1024" src="assets/mountains.webp" alt="" fetchpriority="high">
+    </section>
+
+    <section id="products" class="section" aria-labelledby="products-title">
+      <div class="heading">
+        <h2 id="products-title">AI projects</h2>
+      </div>
+      <div class="projects">
+        <article>
+          <div class="category"><b>01</b> Shared memory · v0.4.0</div>
+          <h3 lang="en">Agent Memory Hub</h3>
+          <p>Switch AI assistants without starting over. If two documents disagree, compare the sources to see which rule still applies.</p>
+          <img src="assets/memory.webp" width="600" height="600" alt="">
+          <div class="links">
+            <a class="case" href="#memory" aria-haspopup="dialog" aria-label="Explore the Agent Memory Hub example">See example <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/AsherChenShi/agent-memory-hub" target="_blank" rel="noopener noreferrer" aria-label="Agent Memory Hub on GitHub">GitHub <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article>
+          <div class="category"><b>02</b> Privacy</div>
+          <h3>Local Privacy Sanitize</h3>
+          <p>Remove email addresses and phone numbers from a support ticket on your device. Review the copy before sharing it with AI.</p>
+          <img src="assets/privacy.webp" width="600" height="600" alt="">
+          <div class="links">
+            <a class="case" href="#privacy" aria-haspopup="dialog" aria-label="Explore the local redaction example">See example <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/AsherChenShi/local-privacy-sanitize" target="_blank" rel="noopener noreferrer" aria-label="Local Privacy Sanitize on GitHub">GitHub <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="heading">
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="profile">
+        <div>
+          <h3>From reviewing software to building it</h3>
+          <p>In security reviews, I often ask who can see the data. If something goes wrong, can we trace a decision back to its source?</p>
+          <p>Once, after a software upgrade, I lost time following a fix I’d written down six months earlier. My notes explained what to change but left out which version the fix applied to.</p>
+          <p>That experience shaped Agent Memory Hub. I wanted to see where each decision came from, when it applied, and how to retire it when things changed.</p>
+          <p class="education">MSc in Computer Science · TU Kaiserslautern, Germany</p>
+        </div>
+        <ol class="history" aria-label="Experience">
+          <li>
+            <span>Jul 2025 – Present</span>
+            <h3>Walmart China <small>Senior Information Security Engineer</small></h3>
+            <p>I review security architecture and have led or contributed to security assessments of at least seven AI products, including an enterprise AI gateway and a workplace assistant.</p>
+          </li>
+          <li>
+            <span>Mar 2023 – Jul 2025</span>
+            <h3>Bosch China <small>Information Security Manager</small></h3>
+            <p>I assessed the security of e-bike apps, cloud platforms and an AI assistant, and coordinated testing, remediation and retesting.</p>
+          </li>
+          <li>
+            <span>2021 — 2022</span>
+            <h3>Fraunhofer IESE <small>Security Research Intern</small></h3>
+            <p>In Germany, I researched static analysis for software security and co-authored a paper at SCORED 2022.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div>
+        <div class="heading">
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <p>Want to try a tool with your team? Tell me about your workflow on X, or report an issue on GitHub.</p>
+      </div>
+      <div class="contact-links">
+        <a href="https://x.com/aisherchen" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#x"/></svg>@aisherchen <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/AsherChenShi" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>AsherChenShi <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Asher Chen</span>
+    <a href="#home">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog id="memory" aria-labelledby="memory-title">
+    <div class="detail">
+      <div class="dialog-top">
+        <div class="category"><b>01</b> Shared memory · v0.4.0</div>
+        <a class="language" lang="zh-CN" hreflang="zh-CN" href="index.html#memory" aria-label="切换到中文">中文</a>
+        <a class="close" href="#products" aria-label="Close example" autofocus>×</a>
+      </div>
+      <h2 id="memory-title" lang="en">Agent Memory Hub</h2>
+      <p>Decisions stay on your device. Once you approve them, authorized assistants can reuse them. The Deep Evidence Network (DEN) finds source passages and flags changes or conflicts across documents.</p>
+      <div class="demo">
+        <div class="demo-label">Sample handoff · Which day does the order count toward?</div>
+        <div aria-live="polite">
+          <div class="before">
+            <strong>Codex finds two passages</strong>
+            <dl class="evidence">
+              <div><dt>Report policy §3</dt><dd>Group orders by UTC date.</dd></div>
+              <div><dt>Amendment §1</dt><dd>From July 1, use Beijing time.</dd></div>
+            </dl>
+          </div>
+          <div class="after" hidden>
+            <strong>You confirm the change. Claude Code takes over.</strong>
+            <p>An order placed at 00:05 Beijing time on July 2 used to count toward July 1. It now belongs to <mark>July 2</mark>.</p>
+            <p class="source-note">Amendment §1 supersedes §3 of the report policy.</p>
+          </div>
+        </div>
+        <button type="button" data-next="Compare sources again">Simulate handoff</button>
+      </div>
+      <h3>Can it find all the evidence?</h3>
+      <p>For 32 MultiHop-RAG questions, the top 10 results contained all the evidence for <strong>6 questions</strong> with the segmented baseline and <strong>23</strong> with DEN fast retrieval. This project benchmark measures retrieval only. It does not score final answers.</p>
+      <details class="benchmarks">
+        <summary>Five more benchmarks and setup notes</summary>
+        <p>On 70 LongMemEval knowledge-update questions, the number with outdated evidence in the top five results fell from 53 to 10. LoCoMo tests retrieval across conversations.</p>
+        <p>Three other tests used 32 questions each. FRAMES checks coverage across documents, NoLiMa-32K looks for clues phrased differently from the question, and RAMDocs tests conflicting claims.</p>
+        <p>Check sources in the local dashboard or export evidence as Markdown, HTML or PPTX. External material stays separate until you approve it for long-term use.</p>
+        <a href="https://github.com/AsherChenShi/agent-memory-hub/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read the guide <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </details>
+      <p class="install-note">Open source · Windows, macOS and Linux</p>
+      <div class="detail-links">
+        <a class="button" href="https://github.com/AsherChenShi/agent-memory-hub/releases/tag/v0.4.0" target="_blank" rel="noopener noreferrer">Try v0.4.0 <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/AsherChenShi/agent-memory-hub/blob/v0.4.0/docs/public-dataset-benchmark.md" target="_blank" rel="noopener noreferrer">Benchmarks <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="privacy" aria-labelledby="privacy-title">
+    <div class="detail">
+      <div class="dialog-top">
+        <div class="category"><b>02</b> Privacy</div>
+        <a class="language" lang="zh-CN" hreflang="zh-CN" href="index.html#privacy" aria-label="切换到中文">中文</a>
+        <a class="close" href="#products" aria-label="Close example" autofocus>×</a>
+      </div>
+      <h2 id="privacy-title">Local Privacy Sanitize</h2>
+      <p>I built a standalone preview tool and plugins for Codex and Claude Code. Checks run locally. The tool never sends the copy for you. It can miss names without labels, so review the result before sharing.</p>
+      <div class="demo">
+        <div class="demo-label">Sample ticket · One email address appears twice</div>
+        <div aria-live="polite">
+          <div class="before">
+            <strong>Original text</strong>
+            <p>The customer’s email is <mark>lin@example.invalid</mark>. Yesterday we sent two confirmations to <mark>lin@example.invalid</mark>, but only one arrived. How should we investigate?</p>
+          </div>
+          <div class="after" hidden>
+            <strong>Local copy · Review required</strong>
+            <p>The customer’s email is <mark>[EMAIL_001]</mark>. Yesterday we sent two confirmations to <mark>[EMAIL_001]</mark>, but only one arrived. How should we investigate?</p>
+          </div>
+        </div>
+        <button type="button" data-next="Show original">Show redacted copy</button>
+      </div>
+      <h3>Available on macOS and Linux</h3>
+      <p>I tested version 0.2.7 on 36 synthetic examples. False positives fell <strong>from 5 to 1</strong>. Cases with missed redactions fell <strong>from 3 to 0</strong>. These figures apply only to this test set.</p>
+      <div class="detail-links">
+        <a class="button" href="https://github.com/AsherChenShi/local-privacy-sanitize/blob/main/README.en.md" target="_blank" rel="noopener noreferrer">Setup guide <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/AsherChenShi/local-privacy-sanitize/blob/main/VALIDATION.md" target="_blank" rel="noopener noreferrer">Report (Chinese) <svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
