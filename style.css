@@ -11,11 +11,12 @@
   color: var(--ink);
   background: var(--paper);
   font: 16px/1.7 "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
-  scroll-padding-top: calc(var(--bar) + 18px);
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
 * { box-sizing: border-box }
+/* Offset section anchors without scrolling the sticky language switch off its current section. */
+main > section[id] { scroll-margin-top: calc(var(--bar) + 18px) }
 body, h1, h2, h3, p, ol { margin: 0 }
 button, a { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent }
 button { cursor: pointer }
@@ -261,6 +262,9 @@ dialog::backdrop { background: rgb(23 24 20 / 47%) }
 .benchmarks summary:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px }
 .benchmarks a { display: inline-flex; align-items: center; gap: 5px }
 .benchmarks p { margin-block: 5px; font-size: 14px }
+.project-guide { margin-top: 18px; border-top: 1px solid var(--line); border-bottom: 0; overflow-wrap: anywhere }
+.project-guide a { display: block; width: fit-content; max-width: 100%; padding-block: 6px }
+.category { overflow-wrap: anywhere }
 #memory .dialog-top { position: sticky; top: 0; background: var(--paper); z-index: 1 }
 #memory .demo { margin-block: 15px; padding-block: 15px }
 .demo button {
